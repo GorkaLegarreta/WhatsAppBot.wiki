@@ -14,3 +14,8 @@ The following screenshot shows the original functionality with the options of 'h
 
 ![image](https://user-images.githubusercontent.com/72439115/208741165-99daaf69-db63-4e39-8d46-070088a36edb.png)
 
+The following screenshot shows the previous version upgraded with two new message types, the 'sorry_not_understand' message if the command we asked to the bot was not correct, and the 'stop_bot' message to shutdown the bot program.
+
+![image](https://user-images.githubusercontent.com/72439115/208743386-bb04bc31-b87c-447d-aa19-dd613913d138.png)
+
+
