@@ -7,3 +7,10 @@ This is the wiki page of the WhatsappBot project. These wiki pages are usually u
 We see the picture of our logo:
 
 ![GREEN AND BLACK LOGO](https://user-images.githubusercontent.com/72439115/208291795-563c176b-822f-4035-a676-5c3f74c654e5.png)
+
+## Screenshots
+
+The following screenshot shows the original functionality with the options of 'hello_bot' message to turn on the bot, the 'turn_on_light' message to turn on the lights, and the 'turn_off_light' message in order to turn off the LED light.
+
+![image](https://user-images.githubusercontent.com/72439115/208741165-99daaf69-db63-4e39-8d46-070088a36edb.png)
+
